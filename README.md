@@ -9,7 +9,7 @@ I'm a 3rd year Information Systems Engineering student at Universidad Tecnológi
 Nacional, Facultad Regional Santa Fe, Argentina.
 
 I enjoy building applications, solving algorithmic problems, and learning through
-hands-on projects. My interests include web development, developer tools, and now leaning towards agentig engineering, trying to build study tools leveraging LLMs.
+hands-on projects. My interests include web development, developer tools, and now leaning towards agentic engineering, trying to build study tools leveraging LLMs.
 
 ## Technologies
 
